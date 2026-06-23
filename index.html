@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engleeful Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+color:white;
+overflow-x:hidden;
+background:#0b1220;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+z-index:1000;
+padding:14px 0;
+}
+
+.navbar{
+display:flex;
+gap:20px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(14px);
+padding:12px 22px;
+border-radius:50px;
+border:1px solid rgba(255,255,255,0.12);
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+font-weight:600;
+font-size:14px;
+padding:8px 14px;
+border-radius:20px;
+transition:0.3s;
+}
+
+.navbar a:hover{background:#f97316;}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+background:url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:900px;
+padding:20px;
+}
+
+.hero h1{
+font-size:92px;
+font-weight:900;
+}
+
+.hero p{
+font-size:22px;
+margin-top:15px;
+opacity:0.9;
+}
+
+.hero a{
+display:inline-block;
+margin-top:25px;
+padding:15px 34px;
+background:#f97316;
+border-radius:12px;
+font-weight:700;
+text-decoration:none;
+color:white;
+}
+
+/* SECTIONS */
+.section{
+padding:110px 10%;
+text-align:center;
+}
+
+.title{
+font-size:42px;
+font-weight:800;
+margin-bottom:50px;
+}
+
+/* BACKGROUNDS */
+#about{background:radial-gradient(circle at top,#1e293b,#0b1220);}
+#levels{background:radial-gradient(circle at top,#ffedd5,#0b1220);}
+#form{background:radial-gradient(circle at top,#dbeafe,#0b1220);}
+
+/* CARDS */
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+}
+
+.card{
+width:320px;
+background:rgba(255,255,255,0.10);
+backdrop-filter:blur(16px);
+border-radius:16px;
+padding:22px;
+border:1px solid rgba(255,255,255,0.15);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* BUTTON */
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 24px;
+background:#25D366;
+border-radius:12px;
+font-weight:700;
+text-decoration:none;
+color:white;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 18px;
+border-radius:50px;
+font-weight:700;
+text-decoration:none;
+color:white;
+}
+
+/* FOOTER */
+footer{
+padding:40px;
+text-align:center;
+background:#000;
+font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="navbar">
+<a href="#about">Biz Kimiz</a>
+<a href="#levels">Seviyeler</a>
+<a href="#form">İletişim</a>
+<a href="https://wa.me/905451938841" target="_blank">WhatsApp</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<h1>ENGLEEFUL ACADEMY</h1>
+<p>İlkokul • Ortaokul • Yetişkinler için İngilizce Eğitimi</p>
+<a href="#form">Hemen Başla</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<h2 class="title">Biz Kimiz?</h2>
+
+<div class="cards">
+<div class="card">Modern eğitim sistemi</div>
+<div class="card">Konuşma odaklı öğrenme</div>
+<div class="card">Online + canlı ders</div>
+<div class="card">Sonuç odaklı yaklaşım</div>
+</div>
+</section>
+
+<!-- LEVELS -->
+<section class="section" id="levels">
+<h2 class="title">Eğitim Seviyeleri</h2>
+
+<div class="cards">
+<div class="card">🧒 İlkokul</div>
+<div class="card">🎓 Ortaokul</div>
+<div class="card">🧑‍💼 Yetişkin</div>
+</div>
+</section>
+
+<!-- WHAT WE OFFER -->
+<section class="section">
+<h2 class="title">🎯 Neler Sunuyoruz?</h2>
+
+<div class="cards">
+<div class="card">📚 PDF Notları</div>
+<div class="card">🎥 Ders Kayıtları</div>
+<div class="card">🗣️ Konuşma Pratiği</div>
+<div class="card">👩‍🏫 Birebir İlgi</div>
+<div class="card">💻 Online Eğitim</div>
+<div class="card">🎓 Düzenli Takip</div>
+</div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+<h2 class="title">🏆 Neden Engleeful Academy?</h2>
+
+<div class="cards">
+<div class="card">👥 Küçük gruplar</div>
+<div class="card">🗣️ Konuşma odaklı sistem</div>
+<div class="card">💻 Online dersler</div>
+<div class="card">📝 Düzenli ödev takibi</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section">
+<h2 class="title">💬 Veli Yorumları</h2>
+
+<div class="cards">
+
+<div class="card">(Ayşe Hanım)
+"Nur hocam harika bir öğretmen, iyi bir abla, iyi bir arkadaş oldu oğluma. Ona İngilizceyi sevdiren, dersi başlaması için dakika saydıran ve en önemlisi LGS döneminde netlerimizi artıran, hep yanında olan, yol gösteren, bizi hiç yalnız bırakmayan... İyi ki siz Nur hocam. Emeklerinize minnettarız."</div>
+
+<div class="card">(Rüveyda Hanım)
+"Kızım için destek aldık, çokkk memnun kaldık. Sayenizde İngilizce notlarımız çok iyiydi. Gönülden öneririm."</div>
+
+<div class="card">(Esra Hanım)
+"Emekleriniz Rüzgar üzerinde çok ama çok büyük. Nur Hanım'a da size de çok teşekkür ederim. İyi ki yollarımız kesişti."</div>
+
+<div class="card">(Sibel Hanım)
+"Oh çok güzel, sistemli, programlı. Bizim için verimli olacağına inanıyorum. Nur hocama güvenim tamdır. Emeğinize sağlık, iyi ki karşılaştık."</div>
+
+<div class="card">(5.Sınıf 1. Grup Velisi)
+"Tamam hocam, çok teşekkür ediyorum. Emeklerinize sağlık. Bugün Nur hocamla da konuştuk. Her şey için çok teşekkür ederiz. İyi ki sizinle karşılaştık. İpek, arkadaşları ve anneleri de çok çok memnunlar."</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="form">
+
+<h2 class="title">📱 Hemen İletişime Geç</h2>
+
+<div class="cards">
+<div class="card" style="width:100%;max-width:700px;">
+
+<h3>Ücretsiz Tanışma Dersi</h3>
+
+<p>
+15-20 dakikalık Zoom görüşmesi yapılır.<br>
++ program hazırlanır.
+</p>
+
+<a class="btn" href="https://wa.me/905451938841">📞 WhatsApp’tan Yaz</a>
+
+</div>
+</div>
+
+<br>
+
+<div class="cards">
+<div class="card" style="width:100%;max-width:700px;">
+📞 0545 193 88 41<br>
+📧 engleeful@gmail.com
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Engleeful Academy
+</footer>
+
+<a class="whatsapp" href="https://wa.me/905451938841">WhatsApp</a>
+
+</body>
+</html>
